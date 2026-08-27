@@ -1,0 +1,1 @@
+import { Property } from '../../models/index.js';export const findById=id=>Property.findById(id);export const findByOwner=ownerId=>Property.find({ownerId});export const create=data=>Property.create(data);

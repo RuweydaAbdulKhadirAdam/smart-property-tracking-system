@@ -1,0 +1,1 @@
+import {Router} from 'express';import {optionalAuthenticate,validate} from '../middleware/core.js';import {asyncHandler} from '../utils/asyncHandler.js';import {check} from './_common.js';import * as c from '../controllers/verification.controller.js';const r=Router();r.post('/check',optionalAuthenticate,validate(check),asyncHandler(c.check));export default r;

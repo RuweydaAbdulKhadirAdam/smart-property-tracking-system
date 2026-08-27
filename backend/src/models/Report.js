@@ -1,0 +1,3 @@
+import { Schema,model,imageSchema } from './_shared.js';
+const schema=new Schema({propertyId:{type:Schema.Types.ObjectId,ref:'Property',required:true},reporterId:{type:Schema.Types.ObjectId,ref:'User',required:true},type:{type:String,enum:['LOST','STOLEN','FOUND'],required:true},status:{type:String,default:'SUBMITTED'},region:String,district:{type:String,required:true},location:String,description:String,evidence:[imageSchema],assignedOfficerId:{type:Schema.Types.ObjectId,ref:'User'},notes:[{authorId:Schema.Types.ObjectId,text:String,createdAt:{type:Date,default:Date.now}}],recovery:{recordedBy:Schema.Types.ObjectId,details:String,receivedByOwner:Boolean,at:Date}},{timestamps:true});
+export default model('Report',schema);

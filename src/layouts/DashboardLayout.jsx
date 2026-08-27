@@ -1,0 +1,1 @@
+import DashboardSidebar from '../navigation/DashboardSidebar.jsx';import DashboardTopbar from '../navigation/DashboardTopbar.jsx';export default function DashboardLayout({children}){return <div className="app-shell"><DashboardSidebar/><main className="dashboard-main"><DashboardTopbar/>{children}</main></div>}

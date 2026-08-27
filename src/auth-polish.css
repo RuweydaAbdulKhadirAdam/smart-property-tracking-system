@@ -1,0 +1,78 @@
+.auth-wrap {
+  min-height: auto;
+  padding: 28px 20px 40px;
+  align-items: start;
+}
+
+.auth-standalone {
+  min-height: 100vh;
+  padding: 20px;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-standalone .auth-card {
+  margin-top: 0;
+  max-width: 360px;
+  padding: 34px 36px;
+  border: 1px solid rgba(255, 255, 255, .26);
+  border-radius: 22px;
+  background: rgba(191, 221, 248, .82);
+  box-shadow: 0 24px 70px rgba(3, 24, 62, .42), inset 0 1px 0 rgba(255, 255, 255, .5);
+  backdrop-filter: blur(12px);
+  color: #fff;
+}
+
+.auth-standalone .auth-card > .eyebrow { color: #075fb3; }
+.auth-standalone .auth-card h1 { color: #062b60; font-size: 30px; }
+.auth-standalone .auth-card > p:not(.eyebrow) { color: #275984; }
+.auth-standalone .field { color: #164875; }
+.auth-standalone .field input {
+  height: 46px;
+  border: 1px solid rgba(61, 126, 184, .42);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, .66);
+  color: #062b60;
+}
+.auth-standalone .field input::placeholder { color: #5b7b9b; }
+.auth-standalone .field input:focus {
+  border-color: #1672d4;
+  box-shadow: 0 0 0 3px rgba(22, 114, 212, .2);
+}
+.auth-standalone .button {
+  min-height: 46px;
+  border: 0;
+  border-radius: 14px;
+  background: #0875d1;
+  color: #fff;
+}
+.auth-standalone .button:hover { background: #075aa5; color: #fff; }
+.auth-standalone .form-note { color: #275984; }
+.auth-standalone .form-note a { color: #075fb3; }
+.auth-standalone .form-error { border-radius: 10px; background: rgba(255, 230, 230, .72); color: #8a1c1c; }
+
+.auth-card {
+  margin-top: 8px;
+  max-width: 400px;
+  padding: 24px 28px;
+}
+
+.auth-card > .eyebrow,
+.auth-card > h1,
+.auth-card > p:not(.eyebrow) { text-align: center; }
+.auth-card > .eyebrow { font-size: 10px; margin-bottom: 9px; }
+.auth-card h1 { font-size: 23px; margin-bottom: 7px; }
+.auth-card > p:not(.eyebrow) { font-size: 12px; margin-bottom: 16px; }
+.auth-card .form { gap: 12px; }
+.auth-card .field { gap: 5px; }
+.auth-card .field input { height: 40px; }
+.auth-card .button { min-height: 42px; }
+
+@media (max-width: 650px) {
+  .auth-wrap { padding: 18px 16px 28px; }
+  .auth-card { margin-top: 0; max-width: 100%; padding: 22px 20px; }
+  .auth-standalone { min-height: 100vh; padding: 16px; }
+  .auth-standalone .auth-card { padding: 28px 22px; border-radius: 18px; }
+}

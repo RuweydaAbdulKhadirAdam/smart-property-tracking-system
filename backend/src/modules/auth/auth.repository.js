@@ -1,0 +1,1 @@
+import { User } from '../../models/index.js';export const findByIdentifier=identifier=>User.findOne({$or:[{email:identifier.toLowerCase()},{phone:identifier}]}).select('+passwordHash');export const createUser=data=>User.create(data);

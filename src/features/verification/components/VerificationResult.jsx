@@ -1,0 +1,1 @@
+import StatusBadge from '../../../components/StatusBadge.jsx';export default function VerificationResult({result}){return <div className="check-result"><StatusBadge status={result.result}/>{result.result==='NOT_REGISTERED'?'This device was not found in the registry. This does not prove legal ownership.':`Purchase allowed: ${result.purchaseAllowed?'Yes':'No'}`}</div>}

@@ -1,0 +1,1 @@
+import PublicHeader from '../navigation/PublicHeader.jsx';import PublicFooter from '../navigation/PublicFooter.jsx';export default function PublicLayout({children,hideHeader=false,hideFooter=false}){return <>{!hideHeader&&<PublicHeader/>}{children}{!hideFooter&&<PublicFooter/>}</>}

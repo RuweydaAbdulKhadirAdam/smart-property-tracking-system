@@ -1,0 +1,1 @@
+import * as service from '../services/domain.service.js';import { ok } from '../utils/apiResponse.js';export const check=async(req,res)=>ok(res,await service.verify(req.user,req.validated.identifier));

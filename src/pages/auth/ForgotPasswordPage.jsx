@@ -1,0 +1,1 @@
+import PublicLayout from '../../layouts/PublicLayout.jsx';export default function ForgotPasswordPage(){return <PublicLayout><main className="simple-page"><p className="eyebrow">ACCOUNT SECURITY</p><h1>Reset your password</h1><p>Password recovery will be connected to the configured account service.</p></main></PublicLayout>}

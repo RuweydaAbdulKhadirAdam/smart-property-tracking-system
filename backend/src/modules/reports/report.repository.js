@@ -1,0 +1,1 @@
+import { Report } from '../../models/index.js';export const findById=id=>Report.findById(id);export const findByReporter=reporterId=>Report.find({reporterId});export const create=data=>Report.create(data);

@@ -1,0 +1,1 @@
+import {Navigate} from 'react-router-dom';import {useAuth} from '../context/AuthContext.jsx';export default function GuestRoute({children}){const {isAuthenticated,role}=useAuth();return isAuthenticated?<Navigate to={`/${String(role).toLowerCase()}/dashboard`} replace/>:children}

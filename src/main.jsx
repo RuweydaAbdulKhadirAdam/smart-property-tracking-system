@@ -1,0 +1,25 @@
+import React from 'react';
+import { createRoot } from 'react-dom/client';
+import { BrowserRouter } from 'react-router-dom';
+import App from './App.jsx';
+import AppProviders from './app/providers.jsx';
+import './styles.css';
+import './brand.css';
+import './forms.css';
+import './data-pages.css';
+import './dashboard.css';
+import './header-polish.css';
+import './homepage-polish.css';
+import './layout-polish.css';
+import './final-polish.css';
+import './services-section.css';
+import './how-preview.css';
+import './home-about.css';
+import './how-layout-polish.css';
+import './how-grid-final.css';
+import './contact-section.css';
+import './home-motion.css';
+import './auth-polish.css';
+
+globalThis.React = React;
+createRoot(document.getElementById('root')).render(<React.StrictMode><BrowserRouter><AppProviders><App /></AppProviders></BrowserRouter></React.StrictMode>);

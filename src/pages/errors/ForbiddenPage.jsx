@@ -1,0 +1,1 @@
+import {Link} from 'react-router-dom';export default function ForbiddenPage(){return <main className="simple-page"><p className="eyebrow">ACCESS CONTROL</p><h1>Access restricted</h1><p>Your account is not authorized for this workspace.</p><Link className="button" to="/">Return home</Link></main>}

@@ -1,0 +1,1 @@
+import { Transaction } from '../../models/index.js';export const findById=id=>Transaction.findById(id);export const findForUser=userId=>Transaction.find({$or:[{sellerId:userId},{buyerId:userId}]});export const create=data=>Transaction.create(data);

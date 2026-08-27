@@ -1,0 +1,2 @@
+import * as service from '../services/auth.service.js';import { ok } from '../utils/apiResponse.js';
+export const register=async(req,res)=>ok(res,await service.register(req.validated),201);export const registerShopkeeper=async(req,res)=>ok(res,await service.register(req.validated,'SHOPKEEPER'),201);export const login=async(req,res)=>ok(res,await service.login(req.validated));export const logout=async(req,res)=>{await service.logout(req.body.refreshToken||'');ok(res,{message:'Logged out'})};

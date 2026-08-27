@@ -1,0 +1,1 @@
+import {apiRequest} from './apiClient.js';export const getProperties=()=>apiRequest('/properties/my');export const getProperty=id=>apiRequest(`/properties/${id}`);export const createProperty=data=>apiRequest('/properties',{method:'POST',body:JSON.stringify(data)});

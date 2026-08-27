@@ -1,0 +1,1 @@
+import { ok } from '../utils/apiResponse.js';export const me=async(req,res)=>ok(res,req.user);export const updateMe=async(req,res)=>{Object.assign(req.user,req.validated);await req.user.save();ok(res,req.user)};
